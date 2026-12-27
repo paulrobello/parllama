@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- Fix startup with Ollama Python 0.6.5 when model list entries include a separate `name` field (#82).
+
+### Changed
+
+- Refresh runtime and development dependencies, including PAR AI Core 0.5.14.
+
 ## [0.10.1] - 2026-10-15
 
 ### Fixed

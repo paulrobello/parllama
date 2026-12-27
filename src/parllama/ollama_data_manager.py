@@ -211,7 +211,7 @@ class OllamaDataManager(MessageSink):
         for model in res.models:
             if not model.model:
                 continue
-            res3 = FullModel(**model.model_dump(), name=model.model)
+            res3 = FullModel(**{**model.model_dump(), "name": model.model})
             all_models.append(LocalModelListItem(res3))
             # break
         all_models.sort(key=_local_model_sort_key(settings.ollama.local_model_sort))
