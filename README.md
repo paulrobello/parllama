@@ -46,11 +46,11 @@
     * [Where we're going](#where-were-going)
 * [License](#license)
 * [What's new](#whats-new)
+  * [v0.10.2](https://github.com/paulrobello/parllama/blob/main/CHANGELOG.md#0102---2026-12-27)
   * [v0.10.1](https://github.com/paulrobello/parllama/blob/main/CHANGELOG.md#0101---2026-10-15)
   * [v0.10.0](https://github.com/paulrobello/parllama/blob/main/CHANGELOG.md#0100---2026-10-15)
   * [v0.9.2](https://github.com/paulrobello/parllama/blob/main/CHANGELOG.md#092---2026-07-10)
   * [v0.9.1](https://github.com/paulrobello/parllama/blob/main/CHANGELOG.md#091---2026-07-05)
-  * [v0.9.0](https://github.com/paulrobello/parllama/blob/main/CHANGELOG.md#090---2026-07-05)
   * [older...](https://github.com/paulrobello/parllama/blob/main/CHANGELOG.md)
 
 [![CI](https://github.com/paulrobello/parllama/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/paulrobello/parllama/actions/workflows/ci.yml)
@@ -622,7 +622,12 @@ PAR LLAMA is released under the MIT License. See [LICENSE](LICENSE) for the full
 
 ## What's new
 
-### v0.10.1 (Latest)
+### v0.10.2 (Latest)
+
+* **Fix**: Startup no longer crashes when Ollama Python 0.6.5 returns an additional model name field (#82).
+* **Dependencies**: Refreshed runtime and development packages, including PAR AI Core 0.5.14.
+
+### v0.10.1
 
 * **Fix**: Deleting a chat message now removes its widget from the chat view; previously the message vanished from the session but the widget stayed on screen and a second delete crashed the app
 * **Fix**: Rare teardown hang removed — background poller threads now stop when the app stops running instead of looping forever in test and embedded runs

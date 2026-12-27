@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.10.2] - 2026-12-27
+
 ### Fixed
 
 - Fix startup with Ollama Python 0.6.5 when model list entries include a separate `name` field (#82).
